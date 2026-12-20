@@ -21,6 +21,9 @@ const examples = {
     "directions map nearby near",
   ],
   rent: [
+    "rent",
+    "room rent",
+    "bed availability",
     "monthly price fees cost rent amount charges",
     "beds rooms vacancy vacant available now availability",
     "budget under rupees sharing double triple single",

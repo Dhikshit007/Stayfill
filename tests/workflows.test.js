@@ -78,3 +78,8 @@ test("WhatsApp verifies exact incoming body", () => {
   assert(!authentic("modified", sig, "sample"));
   assert(!authentic("original", "", "sample"));
 });
+test("rent drafts show inventory and prices while facilities stay separate", () => {
+  assert.match(answer(d, "rent"), /8,000/);
+  assert.match(answer(d, "What is included with rent?"), /facilities/);
+  assert.match(answer(d, "monthly room rent"), /8,000/);
+});
